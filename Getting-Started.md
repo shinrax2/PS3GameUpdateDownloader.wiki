@@ -26,14 +26,13 @@ To run a compiled binary version double-click the extracted executable
 ![Search button](https://raw.githubusercontent.com/shinrax2/PS3GameUpdateDownloader/master/screenshots/main_search.png)
 
 - Now the update select window will appear
-Select a update with the dropdown menu
-
-![Dropdown menu](https://github.com/shinrax2/PS3GameUpdateDownloader/raw/master/screenshots/select_drop.png)
-
-- Select "All" to select all shown updates or the according number
-
-![Num select](https://github.com/shinrax2/PS3GameUpdateDownloader/raw/master/screenshots/select_num.png)
+Select one or multiple updates from the table
+![Selection table](https://github.com/shinrax2/PS3GameUpdateDownloader/raw/master/screenshots/select_table.png)
 
 - Click the "Download" button to start downloading the selected updates!
 
 ![Download button](https://github.com/shinrax2/PS3GameUpdateDownloader/raw/master/screenshots/select_dl.png)
+
+- OR click the "Add to download queue" button to add it to the download queue and go back to the main window to search for updates or manage your download queue
+
+![Add to queue button](https://github.com/shinrax2/PS3GameUpdateDownloader/raw/master/screenshots/select_dlqueue.png)
