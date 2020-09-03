@@ -1,7 +1,8 @@
 # Building PS3GameUpdateDownloader
 
 **Requirements:**
-- `pyinstaller` (for compiled builds)
+
+Run `python -m  pip install -r buildrequirements.txt` to install requirements for building a release.
 
 **build.py**:
 
