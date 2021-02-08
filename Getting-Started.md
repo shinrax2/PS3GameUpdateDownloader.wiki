@@ -4,6 +4,11 @@ This part is only required when you are running the program from source!
 Requirements:
 - Python 3.7
 - pip
+- requests
+- requests[socks]
+- keyring
+- PySimpleGUI
+
 
 Installing the required libaries:
 
