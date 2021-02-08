@@ -1,11 +1,13 @@
 # Building PS3GameUpdateDownloader
 
-**Requirements:**
+# **Requirements:**
+
+* GitPython (and a git client)
+* pyinstaller (optional, only for compiled releases)
+* [UPX](https://github.com/upx/upx/releases/latest) (optional, for compressing compiled releases)
 
 Run `python -m  pip install -r buildrequirements.txt` to install requirements for building a release.
 
-**build.py**:
+# **build.py**:
 
-Run either `python build.py -s -r` for a build running from source or `python build.py -c -r` for a compiled build
-
-If you want to debug it run build.py with the `-d` flag instead of `-r` 
+Run `python build.py -h` to get an overview of accepted flags for the buildscript.
