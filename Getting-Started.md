@@ -17,7 +17,7 @@ Installing the required libaries:
 #  Running it
 To run it from source open a terminal in the main directory and type:
 
-    python main.py
+    python main_ps3gud.py
 
 To run a compiled binary version double-click the extracted executable
 
